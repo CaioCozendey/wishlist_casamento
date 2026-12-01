@@ -118,6 +118,50 @@ export default function Site({ data, say }) {
           <h2 id="lista-t" className="font-serif text-4xl">Lista de presentes</h2>
           <span className="text-sm text-muted">{lista.length} {lista.length === 1 ? 'item' : 'itens'}</span>
         </div>
+        <div className="my-8 mx-auto w-full max-w-3xl px-4">
+          <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#7A1426] via-[#92192E] to-[#5C0E1C] p-6 sm:p-8 text-white shadow-xl shadow-[#7A1426]/25 ring-1 ring-white/15">
+            {/* Brilho decorativo de fundo */}
+            <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
+
+            <div className="relative flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
+              <div className="flex flex-col items-center gap-4 sm:flex-row">
+                {/* Ícone de Pino */}
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm">
+                  <svg
+                    className="h-6 w-6 text-rose-200"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </div>
+
+                <div>
+                  <span className="inline-block rounded-full bg-white/15 px-3 py-0.5 text-xs font-semibold uppercase tracking-wider text-rose-100">
+                    Onde estamos
+                  </span>
+                  <h2 className="mt-1.5 text-lg font-bold tracking-tight sm:text-xl">
+                    Rua Alexandre Assed, 48 — Bairro Cachoeiro
+                  </h2>
+                  <p className="mt-0.5 text-sm text-rose-100/90">
+                    CEP 28180-000 • Cardoso Moreira - RJ
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
         <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Filtrar por categoria">
           {cats.map((k) => (
             <button key={k} aria-pressed={k === filtro} onClick={() => setFiltro(k)}
