@@ -114,11 +114,7 @@ export default function Site({ data, say }) {
       </header>
 
       <section aria-labelledby="lista-t">
-        <div className="mb-4 flex items-baseline justify-between gap-3">
-          <h2 id="lista-t" className="font-serif text-4xl">Lista de presentes</h2>
-          <span className="text-sm text-muted">{lista.length} {lista.length === 1 ? 'item' : 'itens'}</span>
-        </div>
-        <div className="my-8 mx-auto w-full max-w-3xl px-4">
+        <div className="mb-8 mx-auto w-full max-w-3xl px-4">
           <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#7A1426] via-[#92192E] to-[#5C0E1C] p-6 sm:p-8 text-white shadow-xl shadow-[#7A1426]/25 ring-1 ring-white/15">
             {/* Brilho decorativo de fundo */}
             <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
@@ -161,6 +157,10 @@ export default function Site({ data, say }) {
               </div>
             </div>
           </div>
+        </div>
+        <div className="mb-4 flex items-baseline justify-between gap-3">
+          <h2 id="lista-t" className="font-serif text-4xl">Lista de presentes</h2>
+          <span className="text-sm text-muted">{lista.length} {lista.length === 1 ? 'item' : 'itens'}</span>
         </div>
         <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Filtrar por categoria">
           {cats.map((k) => (
