@@ -1,0 +1,15 @@
+{
+  "config": {
+    "nomes": ["Ana", "Bruno"],
+    "mensagem": "Sua presença é o nosso maior presente. Se quiser nos presentear, montamos esta lista com carinho para a nossa nova casa. Você pode comprar o item ou contribuir com uma parte do valor por Pix.",
+    "data": "Sábado, 20 de março de 2027",
+    "pix": { "tipo": "Chave Pix (e-mail)", "chave": "anaebruno@email.com", "titular": "Ana Souza", "cidade": "Sua Cidade" }
+  },
+  "itens": [
+    { "id": 1, "nome": "Jogo de panelas antiaderente", "cat": "Cozinha", "emoji": "🍳", "preco": 389.9, "link": "https://www.exemplo.com.br/panelas" },
+    { "id": 2, "nome": "Air fryer 5 litros", "cat": "Cozinha", "emoji": "🍟", "preco": 459, "link": "https://www.exemplo.com.br/airfryer" },
+    { "id": 3, "nome": "Jogo de cama queen 400 fios", "cat": "Quarto", "emoji": "🛏️", "preco": 329, "link": "https://www.exemplo.com.br/cama" },
+    { "id": 4, "nome": "Kit de toalhas de banho", "cat": "Banheiro", "emoji": "🛁", "preco": 179.9, "link": "https://www.exemplo.com.br/toalhas" },
+    { "id": 5, "nome": "Aspirador robô", "cat": "Casa", "emoji": "🤖", "preco": 899, "link": "https://www.exemplo.com.br/robo" }
+  ]
+}
